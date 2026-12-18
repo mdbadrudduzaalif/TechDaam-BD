@@ -1,0 +1,1 @@
+New  users can register with their name,email,and password.
