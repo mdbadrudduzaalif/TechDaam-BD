@@ -1,0 +1,1 @@
+Displays product specifications in an organized table.

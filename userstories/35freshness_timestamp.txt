@@ -1,0 +1,1 @@
+Shows when product prices were last updated.

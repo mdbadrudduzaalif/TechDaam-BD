@@ -1,0 +1,1 @@
+Redirects users to the retailer's product page when they click Buy Now.
