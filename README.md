@@ -19,9 +19,9 @@
 |---|---|---|---|---|---|
 | 1 | **Md Afif Hasan Leon** | `24-59355-3` | Frontend Developer | `feature/leon-frontend` | `US-11 to US-20, US-51(11 Stories)` |
 | 2 | **Md Badrudduza** | `24-59369-3` | Git Repo Owner, Merge Lead & Backend/Logic Developer | `feature/alif-backend-auth` | `US-21 to US-30, US-52, US-56(12 Stories)` |
-| 3 | **Somiya Binta Sorna** | `24-59404-3` | UI/UX Designer & Wireframe Lead | `feature/sorna-ui-design` | `US-01 to US-10, US-53(11 Stories)` |
-| 4 | **Rocanuzzaman Himel** | `24-59430-3` | Project Manager, Documentation & Data/Admin Lead | `feature/himel-docs-admin` | `US-31 to US-40, US-54(11 Stories)` |
-| 5 | **Rebeka Sultana** | `24-59573-3` | QA Tester & Requirement/Community Analyst | `feature/rebeka-qa-community` | `US-41 to US-50, US-55(11 Stories)` |
+| 3 | **Somiya Binta Sorna** | `24-59404-3` | UI/UX Designer & Wireframe Lead | `feature/somiyasorna` | `US-01 to US-10, US-53(11 Stories)` |
+| 4 | **Rocanuzzaman Himel** | `24-59430-3` | Project Manager, Documentation & Data/Admin Lead | `'feature/himeladmin` | `US-31 to US-40, US-54(11 Stories)` |
+| 5 | **Rebeka Sultana** | `24-59573-3` | QA Tester & Requirement/Community Analyst | `feature/rebeka-qc` | `US-41 to US-50, US-55(11 Stories)` |
 
 ---
 
