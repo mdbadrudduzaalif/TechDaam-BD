@@ -1,0 +1,1 @@
+As a Visitor, I want to tap a 'Filters' button on mobile to open a slide-over filter panel so that price, brand, and store filters do not crowd my small phone screen.
