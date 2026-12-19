@@ -1,0 +1,1 @@
+As a Visitor, I want to see quick site highlights (total parts listed, local retailers, and community builds) on the homepage so that I trust that the platform has useful local PC data.

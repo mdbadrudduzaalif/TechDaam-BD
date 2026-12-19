@@ -1,0 +1,1 @@
+As a Visitor, I want to see the lowest BDT price, cheapest store name, and stock status right on each product card so that I can spot good deals without opening every product page.

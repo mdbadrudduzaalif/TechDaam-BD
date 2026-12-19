@@ -1,0 +1,1 @@
+As a Visitor, I want to read short 'Why Use TechDaam BD?' cards explaining price comparison, compatibility checks, and BDT pricing so that I know how the website helps me before I start browsing.

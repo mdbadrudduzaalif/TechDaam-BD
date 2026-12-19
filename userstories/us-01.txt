@@ -1,0 +1,1 @@
+As a Visitor, I want to see a clear homepage banner with 'Start Your Build' and 'Browse Parts' buttons so that I immediately understand what TechDaam BD offers.
