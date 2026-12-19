@@ -1,0 +1,1 @@
+Catalog, product, and builder pages share data through one API.
