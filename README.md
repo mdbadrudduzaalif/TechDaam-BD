@@ -17,11 +17,11 @@
 
 | SL | Student Name | Student ID | Assigned SE Role | GitHub Feature Branch | Owned User Stories |
 |---|---|---|---|---|---|
-| 1 | **Md Afif Hasan Leon** | `24-59355-3` | Frontend Developer | `feature/leon-frontend` | `US-11 to US-20 (10 Stories)` |
-| 2 | **Md Badrudduza** | `24-59369-3` | Git Repo Owner, Merge Lead & Backend/Logic Developer | `feature/alif-backend-auth` | `US-21 to US-30 (10 Stories)` |
-| 3 | **Somiya Binta Sorna** | `24-59404-3` | UI/UX Designer & Wireframe Lead | `feature/sorna-ui-design` | `US-01 to US-10 (10 Stories)` |
-| 4 | **Rocanuzzaman Himel** | `24-59430-3` | Project Manager, Documentation & Data/Admin Lead | `feature/himel-docs-admin` | `US-31 to US-40 (10 Stories)` |
-| 5 | **Rebeka Sultana** | `24-59573-3` | QA Tester & Requirement/Community Analyst | `feature/rebeka-qa-community` | `US-41 to US-50 (10 Stories)` |
+| 1 | **Md Afif Hasan Leon** | `24-59355-3` | Frontend Developer | `feature/leon-frontend` | `US-11 to US-20, US-51(11 Stories)` |
+| 2 | **Md Badrudduza** | `24-59369-3` | Git Repo Owner, Merge Lead & Backend/Logic Developer | `feature/alif-backend-auth` | `US-21 to US-30, US-52, US-56(12 Stories)` |
+| 3 | **Somiya Binta Sorna** | `24-59404-3` | UI/UX Designer & Wireframe Lead | `feature/sorna-ui-design` | `US-01 to US-10, US-53(11 Stories)` |
+| 4 | **Rocanuzzaman Himel** | `24-59430-3` | Project Manager, Documentation & Data/Admin Lead | `feature/himel-docs-admin` | `US-31 to US-40, US-54(11 Stories)` |
+| 5 | **Rebeka Sultana** | `24-59573-3` | QA Tester & Requirement/Community Analyst | `feature/rebeka-qa-community` | `US-41 to US-50, US-55(11 Stories)` |
 
 ---
 
@@ -29,14 +29,14 @@
 
 Following the course Git Workflow Management Simulation (`feature/* -> dev -> stage -> main`):
 - **Repository Owner & Merge Lead:** Md Badrudduza (`24-59369-3`) initialized `main`, `dev`, and `stage`, reviewed all feature branches, and merged all 50 user story artifacts into `dev`, `stage`, and `main`.
-- **50 Synchronized Artifacts:** Every user story (`US-01` through `US-50`) has a matching file in `user-stories/` and a matching card on the team Trello board.
+- **50 Synchronized Artifacts:** Every user story (`US-01` through `US-56`) has a matching file in `userstories/` and a matching card on the team Trello board.
 
 ## Repository Structure
 
 ```text
 TechDaam-BD-SE-Group04/
 ├── README.md                 # Project overview, Group 04 roster, and branch map
-├── PROJECT_FEATURES.md       # Cumulative log of all 50 user stories across 4 increments
+├── PROJECT_FEATURES.md       # Cumulative log of all 56 user stories across 4 increments
 ├── CHANGELOG.md              # Branch integration and merge history
-└── user-stories/             # All 50 synchronized Trello user story files (US-01..US-50)
+└── user-stories/             # All 56 synchronized Trello user story files (US-01..US-56)
 ```
