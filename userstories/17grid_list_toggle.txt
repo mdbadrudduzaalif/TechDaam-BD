@@ -1,0 +1,1 @@
+Users can switch between grid and list view.
