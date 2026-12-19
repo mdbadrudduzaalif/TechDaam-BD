@@ -1,0 +1,1 @@
+Displays retailer information, branches, warranty, and ratings.
