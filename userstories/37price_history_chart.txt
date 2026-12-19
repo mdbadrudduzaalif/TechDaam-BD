@@ -1,0 +1,1 @@
+Shows product price history for the last 30 or 90 days.
