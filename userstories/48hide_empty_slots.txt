@@ -1,0 +1,1 @@
+Users can hide empty slots in the PC builder.

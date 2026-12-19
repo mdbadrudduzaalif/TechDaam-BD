@@ -1,0 +1,1 @@
+Users can read star ratings and reviews for each retailer.

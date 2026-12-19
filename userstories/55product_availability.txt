@@ -1,0 +1,1 @@
+Users can see if a product is in stock.

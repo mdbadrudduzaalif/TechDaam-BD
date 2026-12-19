@@ -1,0 +1,1 @@
+Users see a reset filters button or friendly 404 page.
