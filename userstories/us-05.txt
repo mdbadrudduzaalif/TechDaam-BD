@@ -1,0 +1,1 @@
+As a Visitor, I want to see featured Bangladeshi retailer logos on the homepage so that I know which trusted local shops are included.
