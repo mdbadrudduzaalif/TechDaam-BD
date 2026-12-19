@@ -1,0 +1,1 @@
+As a Visitor, I want to view a clean Product Detail Page with clear photos, full product name, and breadcrumb navigation so that I can inspect the exact item and easily return to its category.
