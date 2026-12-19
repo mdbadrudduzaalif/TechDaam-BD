@@ -1,0 +1,1 @@
+As a Visitor, I want to use the same top menu and footer links on every page so that I never get lost while moving around the website.

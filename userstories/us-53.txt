@@ -1,0 +1,1 @@
+As a Visitor, I want to clear all applied product filters with one click so that I can quickly return to the full product list without removing each filter individually.

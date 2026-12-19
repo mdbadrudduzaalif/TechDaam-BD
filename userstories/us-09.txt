@@ -1,0 +1,1 @@
+As a Visitor, I want to use a collapsible mobile menu and stacked product cards on my phone so that I can compare prices while shopping in-store at IDB Bhaban or Multiplan.
