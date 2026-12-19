@@ -1,0 +1,1 @@
+Users can add a part to the PC builder from the catalog.
