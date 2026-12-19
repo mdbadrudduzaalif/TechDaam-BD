@@ -1,0 +1,1 @@
+Users can navigate the website using a keyboard.
